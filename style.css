@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; --accent: #ec694d; --bg: #fbf3e6; --card: #fffaf3; --ink: #3a2a22; --sub: #8a7468; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #241a16; --card: #33261f; --ink: #f3e9e1; --sub: #b9a397; }
+}
+body {
+  font-family: ui-rounded, -apple-system, BlinkMacSystemFont, "Hiragino Maru Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
+  line-height: 1.85;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  color: var(--ink);
+  background: var(--bg);
+}
+header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+header img { width: 72px; height: 72px; border-radius: 18px; }
+h1 { font-size: 1.55rem; margin: 0; }
+h2 { font-size: 1.15rem; margin-top: 2.2rem; border-left: 5px solid var(--accent); padding-left: .6rem; }
+a { color: var(--accent); }
+.brand { color: var(--accent); font-weight: 700; }
+.card { background: var(--card); border-radius: 16px; padding: .9rem 1.1rem; margin: .8rem 0; }
+.card p { margin: .3rem 0; }
+.updated { color: var(--sub); font-size: .9rem; }
+footer { margin-top: 3rem; font-size: .85rem; color: var(--sub); }
