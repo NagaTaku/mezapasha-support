@@ -11,6 +11,7 @@ body {
   color: var(--ink);
   background: var(--bg);
 }
+.hero { display: block; width: 100%; height: auto; border-radius: 20px; margin-bottom: 1.4rem; }
 header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
 header img { width: 72px; height: 72px; border-radius: 18px; }
 h1 { font-size: 1.55rem; margin: 0; }
